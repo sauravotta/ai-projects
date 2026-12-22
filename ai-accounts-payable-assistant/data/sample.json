@@ -1,0 +1,74 @@
+{
+  "purchase_orders": [
+    {
+      "po_number": "PO-1001",
+      "vendor": "Acme Office",
+      "currency": "USD",
+      "lines": [
+        {"sku": "PAPER", "quantity": 10, "unit_price": "12.00"},
+        {"sku": "PENS", "quantity": 5, "unit_price": "4.00"}
+      ]
+    },
+    {
+      "po_number": "PO-1002",
+      "vendor": "Blue Supplies",
+      "currency": "USD",
+      "lines": [
+        {"sku": "TONER", "quantity": 2, "unit_price": "75.00"}
+      ]
+    }
+  ],
+  "invoices": [
+    {
+      "invoice_number": "INV-001",
+      "po_number": "PO-1001",
+      "vendor": "Acme Office",
+      "currency": "USD",
+      "total": "140.00",
+      "lines": [
+        {"sku": "PAPER", "quantity": 10, "unit_price": "12.00"},
+        {"sku": "PENS", "quantity": 5, "unit_price": "4.00"}
+      ]
+    },
+    {
+      "invoice_number": "INV-002",
+      "po_number": "PO-1002",
+      "vendor": "Blue Supplies",
+      "currency": "USD",
+      "total": "170.00",
+      "lines": [
+        {"sku": "TONER", "quantity": 2, "unit_price": "85.00"}
+      ]
+    },
+    {
+      "invoice_number": "INV-003",
+      "po_number": "PO-1002",
+      "vendor": "Blue Supplies",
+      "currency": "USD",
+      "total": "150.00",
+      "lines": [
+        {"sku": "TONER", "quantity": 2, "unit_price": "75.00"}
+      ]
+    },
+    {
+      "invoice_number": "INV-003",
+      "po_number": "PO-1002",
+      "vendor": "Blue Supplies",
+      "currency": "USD",
+      "total": "150.00",
+      "lines": [
+        {"sku": "TONER", "quantity": 2, "unit_price": "75.00"}
+      ]
+    },
+    {
+      "invoice_number": "INV-004",
+      "po_number": "PO-9999",
+      "vendor": "Unknown Vendor",
+      "currency": "USD",
+      "total": "25.00",
+      "lines": [
+        {"sku": "CABLE", "quantity": 1, "unit_price": "25.00"}
+      ]
+    }
+  ]
+}
