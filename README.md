@@ -14,3 +14,4 @@ A collection of small AI projects. Each lives in its own folder with its own REA
 | [ai-agentic-rag](./ai-agentic-rag) | Python agentic RAG: local semantic search, OpenRouter agent, and retrieval evaluations |
 | [ai-durable-state](./ai-durable-state) | Python durable swarm demo: SQLite recovery, local human review, and optional OpenRouter |
 | [ai-context-layer](./ai-context-layer) | Python context and integration demo: scoped data, provenance, simulated actions, and OpenRouter |
+| [ai-accounts-payable-assistant](./ai-accounts-payable-assistant) | Invoice and purchase order matching with optional AI explanations and human review |
