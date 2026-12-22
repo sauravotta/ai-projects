@@ -1,0 +1,314 @@
+.page {
+  min-height: 100vh;
+}
+
+.header,
+.main,
+.footer {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 80px;
+  border-bottom: 1px solid #26332c;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+}
+
+.brandMark {
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 10px;
+  background: #a7e9b5;
+  color: #102015;
+  font-size: 24px;
+}
+
+.badge {
+  color: #a3b8a9;
+  border: 1px solid #33453a;
+  border-radius: 100px;
+  padding: 7px 12px;
+  font-size: 12px;
+}
+
+.hero {
+  padding: 74px 0 42px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #a7e9b5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 20px 0;
+  font-size: clamp(36px, 5vw, 60px);
+  letter-spacing: -0.05em;
+  line-height: 1.12;
+}
+
+.hero h1 span {
+  color: #a7e9b5;
+}
+
+.hero > p:last-child {
+  color: #aab9af;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.alert,
+.notice {
+  padding: 20px;
+  border: 1px solid #665b38;
+  border-radius: 12px;
+  background: #211f16;
+  color: #e6dcb9;
+  line-height: 1.6;
+}
+
+.alert strong {
+  display: block;
+}
+
+.notice {
+  border-color: #3d5d48;
+  background: #17241b;
+  color: #d7eddd;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 30px 0 18px;
+}
+
+.card {
+  padding: 26px;
+  border: 1px solid #263a2d;
+  border-radius: 14px;
+  background: #141d18;
+}
+
+.card + .card {
+  margin-top: 18px;
+}
+
+.card h2 {
+  margin: 9px 0 24px;
+  font-size: 23px;
+}
+
+.cardHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.price {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.price span,
+.muted,
+.empty {
+  color: #aab9af;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin: 24px 0;
+}
+
+.stats div {
+  display: grid;
+  gap: 8px;
+}
+
+.stats span {
+  color: #aab9af;
+  font-size: 13px;
+}
+
+.stats strong {
+  font-size: 19px;
+}
+
+.entryBadge,
+.watchBadge {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 100px;
+  color: #dff9e4;
+  background: #285f36;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.watchBadge {
+  color: #f1e7bd;
+  background: #5a4d22;
+}
+
+.metricGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.metricGrid div {
+  display: grid;
+  gap: 4px;
+  padding: 10px;
+  border: 1px solid #263a2d;
+  border-radius: 8px;
+}
+
+.metricGrid span {
+  color: #aab9af;
+  font-size: 11px;
+}
+
+.research {
+  margin: 16px 0;
+}
+
+.research dt {
+  margin-top: 12px;
+  color: #c6e5cd;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.research dd {
+  margin: 5px 0 0;
+  color: #aab9af;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.sources {
+  margin-top: 16px;
+  color: #aab9af;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.sources a {
+  color: #a7e9b5;
+}
+
+.tradeForm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.tradeForm label {
+  display: grid;
+  gap: 7px;
+  color: #c6d3c9;
+  font-size: 13px;
+}
+
+.tradeForm input,
+.tradeForm select {
+  width: 125px;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid #45614e;
+  border-radius: 7px;
+  background: #0c1510;
+  color: #e8eee8;
+  font: inherit;
+}
+
+.page button {
+  min-height: 40px;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 7px;
+  background: #a7e9b5;
+  color: #102015;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.page button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.tableWrap table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+
+.tableWrap th,
+.tableWrap td {
+  padding: 12px 14px 12px 0;
+  border-bottom: 1px solid #263a2d;
+  white-space: nowrap;
+}
+
+.tableWrap th {
+  color: #aab9af;
+  font-weight: 400;
+}
+
+.footer {
+  padding: 36px 0;
+  color: #91a096;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding-top: 48px;
+  }
+
+  .cardHeading {
+    flex-direction: column;
+  }
+}

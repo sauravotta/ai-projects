@@ -1,0 +1,29 @@
+{
+  "name": "ai-stock-analysis",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "node --disable-warning=ExperimentalWarning --experimental-strip-types --test tests/*.test.mjs",
+    "agent": "node --disable-warning=ExperimentalWarning --experimental-strip-types --env-file=.env.local src/agent/run.ts",
+    "agent:watch": "AGENT_LOOP=true node --disable-warning=ExperimentalWarning --experimental-strip-types --env-file=.env.local src/agent/run.ts"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "typescript": "^5"
+  }
+}
